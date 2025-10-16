@@ -28,13 +28,16 @@ namespace Calculs
                 Console.Write("Choix :                          ");
 
                 choix = Console.ReadLine();
+                
+                // choix de l'addition
+                val1 = rand.Next(1, 10);
+                val2 = rand.Next(1, 10);
+               
                 // traitement des choix
                 switch (choix)
                 {
                     case "1":
-                        // choix de l'addition
-                        val1 = rand.Next(1, 10);
-                        val2 = rand.Next(1, 10);
+                      
                         // saisie de la réponse
                         correct = false;
                         while (!correct)
@@ -62,10 +65,8 @@ namespace Calculs
                         }
                         break;
 
-                    case "2":
-                        // choix de la multiplication
-                        val1 = rand.Next(1, 10);
-                        val2 = rand.Next(1, 10);
+                    case "2":                       
+                        
                         // saisie de la réponse
                         correct = false;
                         while (!correct)
